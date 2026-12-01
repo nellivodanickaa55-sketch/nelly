@@ -142,32 +142,41 @@
     </div>
 
     <!-- ШОУРИЛ -->
-    <section class="section showreel" id="showreel">
-      <div class="container">
-        <div class="section-header center reveal">
-          <span class="section-tag" data-i18n="showreel_tag">Showreel</span>
-          <h2 class="section-title">
-            <span data-i18n="showreel_title">Минута, которая</span>
-            <span class="gradient-text italic" data-i18n="showreel_title_highlight">говорит больше</span>
-            <span data-i18n="showreel_title_end">резюме</span>
-          </h2>
-        </div>
-        <div class="reel reveal" id="reel">
-          <video id="reelPreview" muted loop playsinline preload="metadata" poster="showreel-poster.jpg">
-  <source src="showreel.mp4" type="video/mp4">
-</video>
-          <div class="reel-slides" id="reelSlides" aria-hidden="true"></div>
-          <div class="reel-shade" aria-hidden="true"></div>
-          <div class="reel-caption" aria-hidden="true"><span class="reel-rec"><i></i>REC</span><span id="reelTime">00:00</span></div>
-          <button class="reel-play" id="reelPlay" aria-label="Смотреть шоурил со звуком">
-            <span class="reel-play-ring"></span>
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          </button>
-          <span class="reel-soon" data-i18n="showreel_soon">Шоурил в монтаже</span>
-          <div class="reel-title">Nelly — Showreel</div>
-        </div>
+  <section id="showreel" class="showreel">
+  <div class="container">
+    <span class="section-tag" data-i18n="showreel_tag">Шоурил</span>
+    <h2 class="section-title">
+      <span data-i18n="showreel_title">Мой</span>
+      <span class="gradient-text italic" data-i18n="showreel_title_highlight">шоурил</span>
+      <span data-i18n="showreel_title_end">в движении</span>
+    </h2>
+
+    <div class="reel" id="reel">
+      <video id="reelPreview" muted loop playsinline preload="metadata" poster="images/portfolio/showreel-poster.jpg">
+        <source src="images/portfolio/showreel.mp4" type="video/mp4">
+      </video>
+
+      <div class="reel-slides" id="reelSlides"></div>
+      <div class="reel-shade" id="reelShade"></div>
+
+      <div class="reel-caption" id="reelCaption">
+        <span class="reel-rec"></span>
+        <span class="reel-time" id="reelTime">00:00</span>
       </div>
-    </section>
+
+      <button class="reel-play" id="reelPlay" type="button" aria-label="Смотреть шоурил">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+          <path d="M8 5v14l11-7z" fill="currentColor"/>
+        </svg>
+      </button>
+
+      <div class="reel-info">
+        <span class="reel-soon" data-i18n="showreel_soon">Шоурил в монтаже</span>
+        <h3 class="reel-name">Nelly — Showreel</h3>
+      </div>
+    </div>
+  </div>
+</section>
 
     <!-- ФИЛОСОФИЯ -->
     <section class="section manifest" id="manifest">
